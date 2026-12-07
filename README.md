@@ -57,24 +57,16 @@ verified_benchmarks:
 
 ### `02 // FLAGSHIP_SYSTEMS`
 
-<div align="center">
-
-<!-- Live GitHub Repository Pin Cards -->
-<a href="https://github.com/DaduDev/Agent-Gate">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DaduDev&repo=Agent-Gate&theme=dark&bg_color=07080a&border_color=1e293b&title_color=38bdf8&icon_color=10b981&text_color=cbd5e1" alt="Agent-Gate Repo" />
-</a>
-<a href="https://github.com/DaduDev/Pit_Wall_AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DaduDev&repo=Pit_Wall_AI&theme=dark&bg_color=07080a&border_color=1e293b&title_color=38bdf8&icon_color=10b981&text_color=cbd5e1" alt="PitWallAI Repo" />
-</a>
-
-</div>
-
-<br />
-
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>⚡ <a href="https://github.com/DaduDev/Agent-Gate">Agent-Gate</a> — <code>MCP Control Plane</code></h4>
+      <p>
+        <a href="https://github.com/DaduDev/Agent-Gate">
+          <img src="https://img.shields.io/github/stars/DaduDev/Agent-Gate?style=flat-square&color=38bdf8&labelColor=07080a&logo=github" alt="Agent-Gate Stars" />
+          <img src="https://img.shields.io/github/last-commit/DaduDev/Agent-Gate?style=flat-square&color=10b981&labelColor=07080a" alt="Agent-Gate Last Commit" />
+        </a>
+      </p>
       <sub><code>Python 3.12+</code> · <code>FastAPI</code> · <code>PostgreSQL 16</code> · <code>Redis 7 (Lua)</code> · <code>OTel</code> · <code>k6</code></sub>
       <br /><br />
       <ul>
@@ -85,6 +77,12 @@ verified_benchmarks:
     </td>
     <td width="50%" valign="top">
       <h4>🏎️ <a href="https://github.com/DaduDev/Pit_Wall_AI">PitWallAI</a> — <code>4-Agent A2A Strategy</code> · <a href="https://pit-wall-ai.onrender.com/">Live ↗</a></h4>
+      <p>
+        <a href="https://github.com/DaduDev/Pit_Wall_AI">
+          <img src="https://img.shields.io/github/stars/DaduDev/Pit_Wall_AI?style=flat-square&color=38bdf8&labelColor=07080a&logo=github" alt="PitWallAI Stars" />
+          <img src="https://img.shields.io/github/last-commit/DaduDev/Pit_Wall_AI?style=flat-square&color=10b981&labelColor=07080a" alt="PitWallAI Last Commit" />
+        </a>
+      </p>
       <sub><code>Google ADK</code> · <code>Gemini</code> · <code>FastAPI</code> · <code>DuckDB</code> · <code>React</code> · <code>Docker</code> · <code>Supabase</code></sub>
       <br /><br />
       <ul>
@@ -161,12 +159,12 @@ verified_benchmarks:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DaduDev&show_icons=true&hide_border=true&bg_color=07080a&title_color=38bdf8&icon_color=10b981&text_color=cbd5e1&ring_color=38bdf8" alt="GitHub Stats" />
-<img height="165" src="https://streak-stats.demolab.com/?user=DaduDev&hide_border=true&background=07080a&stroke=1e293b&ring=38bdf8&fire=10b981&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" />
+<p>
+  <img src="https://img.shields.io/github/followers/DaduDev?style=for-the-badge&color=38bdf8&labelColor=07080a&logo=github" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/DaduDev?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=10b981&labelColor=07080a&logo=github" alt="Total Stars" />
+</p>
 
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DaduDev&bg_color=07080a&color=94a3b8&line=38bdf8&point=10b981&area=true&area_color=0c4a6e&hide_border=true&custom_title=Contribution%20Pulse%20%E2%80%94%20%40DaduDev" width="100%" alt="Contribution Graph" />
+<img src="https://streak-stats.demolab.com/?user=DaduDev&hide_border=true&background=07080a&stroke=1e293b&ring=38bdf8&fire=10b981&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07080a,50:0d1b2a,100:07080a&height=90&section=footer" width="100%" alt="Footer" />
 
